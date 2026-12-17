@@ -1,23 +1,70 @@
 {
-  "2317": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+  "2303": {
+    "year": 2026,
+    "source": "聯電 2026 年第三季法說會(依應用別)",
+    "verified": true,
     "items": [
       {
-        "item": "雲端與網路產品",
-        "percent": 40.0
+        "item": "通訊",
+        "percent": 39
+      },
+      {
+        "item": "消費性電子",
+        "percent": 32
+      },
+      {
+        "item": "電腦",
+        "percent": 13
+      },
+      {
+        "item": "其他",
+        "percent": 16
+      }
+    ]
+  },
+  "2308": {
+    "year": 2026,
+    "source": "台達電 2026 年第三季法說會(依事業群)",
+    "verified": true,
+    "items": [
+      {
+        "item": "電源及零組件",
+        "percent": 54
+      },
+      {
+        "item": "基礎設施",
+        "percent": 33
+      },
+      {
+        "item": "自動化",
+        "percent": 8
+      },
+      {
+        "item": "交通",
+        "percent": 5
+      }
+    ]
+  },
+  "2317": {
+    "year": 2026,
+    "source": "鴻海 2026 年第三季法說會(依產品別)",
+    "verified": true,
+    "items": [
+      {
+        "item": "雲端網路產品",
+        "percent": 54
       },
       {
         "item": "消費智能產品",
-        "percent": 38.0
+        "percent": 29
       },
       {
         "item": "電腦終端產品",
-        "percent": 15.0
+        "percent": 12
       },
       {
         "item": "元件及其他產品",
-        "percent": 7.0
+        "percent": 5
       }
     ]
   },
@@ -52,6 +99,59 @@
       }
     ]
   },
+  "2345": {
+    "year": 2026,
+    "source": "智邦 2026 年前三季(依產品別,其他為推算)",
+    "verified": true,
+    "items": [
+      {
+        "item": "網路應用設備",
+        "percent": 49.9
+      },
+      {
+        "item": "網路交換器",
+        "percent": 47.8
+      },
+      {
+        "item": "其他",
+        "percent": 2.3
+      }
+    ]
+  },
+  "2357": {
+    "year": 2026,
+    "source": "華碩 2026 年第三季法說會(依事業群,約略值)",
+    "verified": true,
+    "items": [
+      {
+        "item": "系統事業群(筆電與消費電腦)",
+        "percent": 50
+      },
+      {
+        "item": "基礎設施事業群(伺服器)",
+        "percent": 30
+      },
+      {
+        "item": "開放平台事業群(主機板與顯示卡)",
+        "percent": 20
+      }
+    ]
+  },
+  "2379": {
+    "year": 2026,
+    "source": "瑞昱 2026 年第三季法說會(依應用別)",
+    "verified": true,
+    "items": [
+      {
+        "item": "非 PC 相關",
+        "percent": 70
+      },
+      {
+        "item": "PC 相關",
+        "percent": 30
+      }
+    ]
+  },
   "2383": {
     "year": 2025,
     "source": "2025 年度股東會年報",
@@ -67,6 +167,25 @@
       {
         "item": "其它",
         "percent": 0.91
+      }
+    ]
+  },
+  "2454": {
+    "year": 2026,
+    "source": "聯發科 2026 年第三季法說會(依產品別)",
+    "verified": true,
+    "items": [
+      {
+        "item": "智慧邊緣平台",
+        "percent": 58
+      },
+      {
+        "item": "手機",
+        "percent": 37
+      },
+      {
+        "item": "電源管理 IC",
+        "percent": 5
       }
     ]
   },
@@ -102,6 +221,25 @@
       }
     ]
   },
+  "3231": {
+    "year": 2026,
+    "source": "緯創 2026 年第三季法說會(依產品別,其他為推算)",
+    "verified": true,
+    "items": [
+      {
+        "item": "伺服器",
+        "percent": 83
+      },
+      {
+        "item": "筆電",
+        "percent": 12
+      },
+      {
+        "item": "其他",
+        "percent": 5
+      }
+    ]
+  },
   "3293": {
     "year": 2025,
     "source": "2025 年度股東會年報",
@@ -117,6 +255,21 @@
       {
         "item": "商用電子遊戲機",
         "percent": 3.32
+      }
+    ]
+  },
+  "3711": {
+    "year": 2026,
+    "source": "日月光投控 2026 年第三季法說會(依事業別)",
+    "verified": true,
+    "items": [
+      {
+        "item": "封裝測試",
+        "percent": 62
+      },
+      {
+        "item": "電子代工服務(EMS)",
+        "percent": 38
       }
     ]
   },
