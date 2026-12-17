@@ -15,11 +15,13 @@
 """
 
 import argparse
+import http.client
 import io
 import json
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -182,7 +184,8 @@ def fetch(codes, year, delay):
                     raise Throttled()  # 被限流時下載連結會回傳 HTML 錯誤頁
                 snippet, status = extract_snippet(pdf)
                 break
-            except Throttled:
+            # 限流時伺服器也可能直接斷線,或回傳沒有 HTTP 狀態列的 HTML
+            except (Throttled, http.client.HTTPException, ConnectionError, urllib.error.URLError):
                 wait = 30 * (attempt + 1)
                 print(f"[{number}/{len(codes)}] {code} 被限流,等 {wait} 秒", flush=True)
                 time.sleep(wait)
