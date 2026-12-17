@@ -168,6 +168,25 @@
       }
     ]
   },
+  "2376": {
+    "year": 2026,
+    "source": "技嘉 2026 年前三季法說會(依產品別)",
+    "verified": true,
+    "items": [
+      {
+        "item": "伺服器",
+        "percent": 78
+      },
+      {
+        "item": "電腦組件(主機板與顯示卡)",
+        "percent": 19
+      },
+      {
+        "item": "其他",
+        "percent": 3
+      }
+    ]
+  },
   "2379": {
     "year": 2026,
     "source": "瑞昱 2026 年第三季法說會(依應用別)",
@@ -198,6 +217,29 @@
       {
         "item": "其它",
         "percent": 0.91
+      }
+    ]
+  },
+  "2409": {
+    "year": 2026,
+    "source": "友達 2026 年第三季法說會(依事業,其他為推算)",
+    "verified": true,
+    "items": [
+      {
+        "item": "顯示科技",
+        "percent": 46
+      },
+      {
+        "item": "智慧移動(車用)",
+        "percent": 30
+      },
+      {
+        "item": "垂直場域",
+        "percent": 20
+      },
+      {
+        "item": "其他",
+        "percent": 4
       }
     ]
   },
@@ -268,6 +310,29 @@
       {
         "item": "大尺寸驅動晶片",
         "percent": 17
+      }
+    ]
+  },
+  "3037": {
+    "year": 2026,
+    "source": "欣興 2026 年第三季(依產品別,其他為推算)",
+    "verified": true,
+    "items": [
+      {
+        "item": "ABF 載板",
+        "percent": 55
+      },
+      {
+        "item": "BT 載板",
+        "percent": 7
+      },
+      {
+        "item": "HDI",
+        "percent": 27
+      },
+      {
+        "item": "其他(PCB、軟板等)",
+        "percent": 11
       }
     ]
   },
