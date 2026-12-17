@@ -130,6 +130,29 @@
       }
     ]
   },
+  "2344": {
+    "year": 2026,
+    "source": "華邦電 2026 年第三季法說會(依產品別)",
+    "verified": true,
+    "items": [
+      {
+        "item": "客製化記憶體(DRAM)",
+        "percent": 58
+      },
+      {
+        "item": "快閃記憶體(Flash)",
+        "percent": 32
+      },
+      {
+        "item": "邏輯 IC",
+        "percent": 9
+      },
+      {
+        "item": "其他",
+        "percent": 1
+      }
+    ]
+  },
   "2345": {
     "year": 2026,
     "source": "智邦 2026 年前三季(依產品別,其他為推算)",
@@ -146,6 +169,21 @@
       {
         "item": "其他",
         "percent": 2.3
+      }
+    ]
+  },
+  "2353": {
+    "year": 2026,
+    "source": "宏碁 2026 年第三季法說會(依產品別)",
+    "verified": true,
+    "items": [
+      {
+        "item": "電腦與顯示器",
+        "percent": 65
+      },
+      {
+        "item": "非電腦業務",
+        "percent": 35
       }
     ]
   },
@@ -184,6 +222,25 @@
       {
         "item": "其他",
         "percent": 3
+      }
+    ]
+  },
+  "2377": {
+    "year": 2025,
+    "source": "微星 2026 年 3 月法說會(2025 全年,依產品別)",
+    "verified": true,
+    "items": [
+      {
+        "item": "零組件(板卡、顯示卡等)",
+        "percent": 50
+      },
+      {
+        "item": "系統(桌機、筆電等)",
+        "percent": 42
+      },
+      {
+        "item": "其他(伺服器等)",
+        "percent": 8
       }
     ]
   },
@@ -373,6 +430,63 @@
       }
     ]
   },
+  "3443": {
+    "year": 2026,
+    "source": "創意 2026 年第三季法說會(依營收型態,約略值)",
+    "verified": true,
+    "items": [
+      {
+        "item": "量產(Turnkey)",
+        "percent": 90
+      },
+      {
+        "item": "NRE 與 IP",
+        "percent": 10
+      }
+    ]
+  },
+  "3481": {
+    "year": 2026,
+    "source": "群創 2026 年第三季(依應用別)",
+    "verified": true,
+    "items": [
+      {
+        "item": "車用",
+        "percent": 40
+      },
+      {
+        "item": "電視",
+        "percent": 28
+      },
+      {
+        "item": "手機及商用",
+        "percent": 16
+      },
+      {
+        "item": "可攜式電腦",
+        "percent": 13
+      },
+      {
+        "item": "桌上型螢幕",
+        "percent": 3
+      }
+    ]
+  },
+  "3529": {
+    "year": 2026,
+    "source": "力旺 2026 年第三季法說會(依收入類型)",
+    "verified": true,
+    "items": [
+      {
+        "item": "權利金",
+        "percent": 63.6
+      },
+      {
+        "item": "授權金",
+        "percent": 36.4
+      }
+    ]
+  },
   "3711": {
     "year": 2026,
     "source": "日月光投控 2026 年第三季法說會(依事業別)",
@@ -403,6 +517,21 @@
       {
         "item": "醋酸酐",
         "percent": 0.04
+      }
+    ]
+  },
+  "5274": {
+    "year": 2026,
+    "source": "信驊 2026 年第二季財報(依產品別)",
+    "verified": true,
+    "items": [
+      {
+        "item": "BMC 晶片",
+        "percent": 97
+      },
+      {
+        "item": "其他產品",
+        "percent": 3
       }
     ]
   },
@@ -443,6 +572,37 @@
       {
         "item": "其他",
         "percent": 5.4
+      }
+    ]
+  },
+  "8299": {
+    "year": 2026,
+    "source": "群聯 2026 年第三季法說會(依產品別)",
+    "verified": true,
+    "items": [
+      {
+        "item": "AI 生態系模組",
+        "percent": 57
+      },
+      {
+        "item": "嵌入式 ODM 模組",
+        "percent": 24
+      },
+      {
+        "item": "工控模組",
+        "percent": 9
+      },
+      {
+        "item": "控制 IC",
+        "percent": 5
+      },
+      {
+        "item": "零售模組",
+        "percent": 2
+      },
+      {
+        "item": "其他",
+        "percent": 3
       }
     ]
   }
