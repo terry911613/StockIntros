@@ -125,10 +125,27 @@ def parse_prose(text):
     return []
 
 
+def columns_newest_first(text):
+    """表頭年度(民國或西元)先出現較新的年度,代表欄位由新到舊。"""
+    years = [int(y) for y in re.findall(r"(?<!\d)(\d{3}|20\d{2})\s*年", text[:400])]
+    years = [y for y in years if 100 <= y <= 130 or 2011 <= y <= 2030]
+    return len(years) >= 2 and years[0] > years[1]
+
+
+def drop_total_row(items):
+    """表格的「銷貨淨額/營業收入淨額」等總計列沒被辨識時,以「等於其他列合計」判斷並移除。"""
+    for index, entry in enumerate(items):
+        rest = sum(other["percent"] for i, other in enumerate(items) if i != index)
+        if len(items) >= 3 and entry["percent"] >= 98 and abs(entry["percent"] - rest) <= 1.5:
+            return items[:index] + items[index + 1:]
+    return items
+
+
 def parse_mix(snippet):
     """解析「品名 金額 比例」的表格列,遇到合計/總計就停。"""
     start = min((snippet.find(k) for k in KEYWORDS if k in snippet), default=0)
     items = []
+    newest_first = columns_newest_first(snippet[start:])
     for raw in snippet[start:].splitlines():
         line = raw.replace("％", "%").strip()
         tokens = line.split()
@@ -151,8 +168,10 @@ def parse_mix(snippet):
         percents = [p for p in percents if 0 <= p <= 100]
         if not percents:
             continue
-        # 多年度並列時,最後一欄通常是最新年度
-        items.append({"item": name, "percent": round(percents[-1], 2)})
+        # 多年度並列時,依表頭年度順序決定取第一欄(新→舊)或最後一欄(舊→新)
+        pick = percents[0] if newest_first else percents[-1]
+        items.append({"item": name, "percent": round(pick, 2)})
+    items = drop_total_row(items)
     if not 95 <= sum(entry["percent"] for entry in items) <= 105:
         prose = parse_prose(snippet[start:])
         if prose:
