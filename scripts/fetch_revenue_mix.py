@@ -206,6 +206,17 @@ def fetch(codes, year, delay):
         time.sleep(delay)
 
 
+def labels_look_clean(items):
+    """項目名稱常會夾到年報的句子片段(例如「本公司一一四年度…總營業額約」),這類不收。"""
+    for entry in items:
+        label = entry["item"]
+        if not 2 <= len(label) <= 18:
+            return False
+        if re.search(r"本公司|年度|營業額|百分|合計|說明|\d{3}|約$|^[務品入]", label):
+            return False
+    return True
+
+
 def build(year):
     result, review = {}, []
     if OUTPUT.exists():
@@ -216,7 +227,7 @@ def build(year):
             continue  # 人工修正過的不覆蓋
         items = parse_mix(path.read_text(encoding="utf-8"))
         total = sum(entry["percent"] for entry in items)
-        if len(items) >= 1 and 95 <= total <= 105:
+        if len(items) >= 1 and 95 <= total <= 105 and labels_look_clean(items):
             result[code] = {"year": year, "source": f"{year} 年度股東會年報", "items": items}
         else:
             result.pop(code, None)
