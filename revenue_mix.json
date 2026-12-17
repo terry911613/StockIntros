@@ -3874,24 +3874,25 @@
     ]
   },
   "2059": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年 8 月法說會(Q2),依產品別",
+    "verified": true,
     "items": [
       {
         "item": "導軌",
-        "percent": 98.0
-      },
-      {
-        "item": "滑軌",
-        "percent": 0.0
+        "percent": 97.87
       },
       {
         "item": "鉸鏈",
-        "percent": 1.0
+        "percent": 0.89
+      },
+      {
+        "item": "滑軌",
+        "percent": 0.03
       },
       {
         "item": "其他",
-        "percent": 1.0
+        "percent": 1.21
       }
     ]
   },
@@ -4513,6 +4514,25 @@
       }
     ]
   },
+  "2301": {
+    "year": 2026,
+    "source": "2026 Q3 法說會(10/30),依部門營收;資訊及消費性電子為推算",
+    "verified": true,
+    "items": [
+      {
+        "item": "雲端及物聯網",
+        "percent": 59
+      },
+      {
+        "item": "光電(含車電)",
+        "percent": 14
+      },
+      {
+        "item": "資訊及消費性電子(推算)",
+        "percent": 27
+      }
+    ]
+  },
   "2302": {
     "year": 2025,
     "source": "2025 年度股東會年報",
@@ -5026,6 +5046,29 @@
       }
     ]
   },
+  "2360": {
+    "year": 2026,
+    "source": "2026 Q3 法說會(10/29),母公司產品別",
+    "verified": true,
+    "items": [
+      {
+        "item": "量測及自動化檢測設備",
+        "percent": 52
+      },
+      {
+        "item": "半導體/光子測試解決方案",
+        "percent": 42
+      },
+      {
+        "item": "其他",
+        "percent": 5
+      },
+      {
+        "item": "Turnkey 方案",
+        "percent": 1
+      }
+    ]
+  },
   "2362": {
     "year": 2025,
     "source": "2025 年度股東會年報",
@@ -5365,6 +5408,33 @@
       {
         "item": "車用顯示器等",
         "percent": 5.36
+      }
+    ]
+  },
+  "2395": {
+    "year": 2026,
+    "source": "2026 前三季法說會(11/4),依事業群營收",
+    "verified": true,
+    "items": [
+      {
+        "item": "智能系統(iSystems)",
+        "percent": 41.4
+      },
+      {
+        "item": "嵌入式(Embedded)",
+        "percent": 32.1
+      },
+      {
+        "item": "Advantech Service+ 及其他",
+        "percent": 14.7
+      },
+      {
+        "item": "物聯網自動化(iAutomation)",
+        "percent": 6.3
+      },
+      {
+        "item": "智能服務(iService)",
+        "percent": 5.5
       }
     ]
   },
@@ -5872,6 +5942,29 @@
       {
         "item": "其他",
         "percent": 10.0
+      }
+    ]
+  },
+  "2449": {
+    "year": 2026,
+    "source": "2026 Q3 法說會(12/2),依製程別;其他為推算",
+    "verified": true,
+    "items": [
+      {
+        "item": "產品測試(Final Test)",
+        "percent": 58.4
+      },
+      {
+        "item": "晶圓測試(Wafer Probe)",
+        "percent": 30.0
+      },
+      {
+        "item": "預燒(Burn-in)",
+        "percent": 9.8
+      },
+      {
+        "item": "其他(推算)",
+        "percent": 1.8
       }
     ]
   },
@@ -9761,16 +9854,21 @@
     ]
   },
   "3189": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 Q3 法說會,依產品別;其他(含隱形眼鏡)為推算",
+    "verified": true,
     "items": [
       {
-        "item": "載板部門",
-        "percent": 82.11
+        "item": "ABF 載板",
+        "percent": 47
       },
       {
-        "item": "光學部門",
-        "percent": 17.89
+        "item": "BT 載板",
+        "percent": 38
+      },
+      {
+        "item": "其他(含隱形眼鏡,推算)",
+        "percent": 15
       }
     ]
   },
@@ -15868,12 +15966,21 @@
     ]
   },
   "4958": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 上半年法說會(8/11),依應用別;電腦消費及其他為推算",
+    "verified": true,
     "items": [
       {
-        "item": "各式印刷電路板",
-        "percent": 100.0
+        "item": "行動通訊(手機)",
+        "percent": 53.6
+      },
+      {
+        "item": "伺服器/光模塊/IC 載板",
+        "percent": 21.6
+      },
+      {
+        "item": "電腦消費及其他(推算)",
+        "percent": 24.8
       }
     ]
   },
