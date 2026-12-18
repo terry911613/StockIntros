@@ -20216,6 +20216,29 @@
       }
     ]
   },
+  "6164": {
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(2026年第三季產品別,依金額計算)",
+    "verified": true,
+    "items": [
+      {
+        "item": "LED元件",
+        "percent": 43.8
+      },
+      {
+        "item": "低溫照明",
+        "percent": 33.4
+      },
+      {
+        "item": "商業照明",
+        "percent": 13.5
+      },
+      {
+        "item": "其他",
+        "percent": 9.2
+      }
+    ]
+  },
   "6165": {
     "year": 2025,
     "source": "2025 年度股東會年報",
@@ -21547,24 +21570,25 @@
     ]
   },
   "6275": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(2026/1~2026/9 累計營收結構)",
+    "verified": true,
     "items": [
       {
-        "item": "散熱風扇及模組",
-        "percent": 84.19
+        "item": "汽車電子",
+        "percent": 46
       },
       {
-        "item": "空氣系列",
-        "percent": 8.96
+        "item": "高階運算系統",
+        "percent": 29
       },
       {
-        "item": "水系列",
-        "percent": 4.86
+        "item": "生活科技系統",
+        "percent": 16
       },
       {
-        "item": "其他",
-        "percent": 1.99
+        "item": "工業設備及其他",
+        "percent": 9
       }
     ]
   },
@@ -22603,6 +22627,25 @@
       }
     ]
   },
+  "6517": {
+    "year": 2026,
+    "source": "2026 年第二季法說會簡報(2026Q2 產品別營收)",
+    "verified": true,
+    "items": [
+      {
+        "item": "鏡頭",
+        "percent": 57.93
+      },
+      {
+        "item": "鏡片",
+        "percent": 35.2
+      },
+      {
+        "item": "其他",
+        "percent": 6.87
+      }
+    ]
+  },
   "6523": {
     "year": 2025,
     "source": "2025 年度股東會年報",
@@ -22822,24 +22865,25 @@
     ]
   },
   "6548": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(2026 Q3 產品別,依銷售金額)",
+    "verified": true,
     "items": [
       {
-        "item": "IC 導線架",
-        "percent": 69.98
+        "item": "Leaded L/F",
+        "percent": 48
       },
       {
-        "item": "封膠樹酯",
-        "percent": 20.81
+        "item": "QFN",
+        "percent": 29
       },
       {
-        "item": "LED導線架",
-        "percent": 6.96
+        "item": "Discrete",
+        "percent": 15
       },
       {
-        "item": "其他",
-        "percent": 2.25
+        "item": "EMC-QFN",
+        "percent": 8
       }
     ]
   },
@@ -22944,24 +22988,33 @@
     ]
   },
   "6573": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(銷售分析-產品別)",
+    "verified": true,
     "items": [
       {
-        "item": "二極體",
-        "percent": 19.44
+        "item": "Bridge Rectifiers",
+        "percent": 64.1
       },
       {
-        "item": "橋式整流器",
-        "percent": 56.02
+        "item": "Rectifiers Diodes",
+        "percent": 22.8
       },
       {
-        "item": "太陽能二極體",
-        "percent": 18.28
+        "item": "Protection",
+        "percent": 4.6
       },
       {
-        "item": "其他",
-        "percent": 6.26
+        "item": "Solar Diodes",
+        "percent": 3.1
+      },
+      {
+        "item": "Others",
+        "percent": 2.9
+      },
+      {
+        "item": "Small Signal",
+        "percent": 2.4
       }
     ]
   },
@@ -24287,20 +24340,21 @@
     ]
   },
   "6751": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(2026 1-9月產品別)",
+    "verified": true,
     "items": [
       {
-        "item": "系統整合",
-        "percent": 50.65
+        "item": "IT產品",
+        "percent": 53
       },
       {
-        "item": "工程收入",
-        "percent": 20.65
+        "item": "人力服務",
+        "percent": 36
       },
       {
-        "item": "其他服務",
-        "percent": 28.7
+        "item": "OT產品",
+        "percent": 11
       }
     ]
   },
@@ -25001,24 +25055,21 @@
     ]
   },
   "6856": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(2026前三季營收佔比)",
+    "verified": true,
     "items": [
       {
-        "item": "廣告業務",
-        "percent": 26.11
-      },
-      {
         "item": "產品銷售",
-        "percent": 60.82
+        "percent": 55.3
       },
       {
-        "item": "節目製作",
-        "percent": 13.07
+        "item": "廣告收入",
+        "percent": 31.9
       },
       {
-        "item": "其他",
-        "percent": 0.0
+        "item": "節目製作收入",
+        "percent": 12.8
       }
     ]
   },
@@ -25113,6 +25164,21 @@
       {
         "item": "其他",
         "percent": 3.93
+      }
+    ]
+  },
+  "6872": {
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(115年前三季,依金額計算)",
+    "verified": true,
+    "items": [
+      {
+        "item": "NaviFUS產品",
+        "percent": 98.0
+      },
+      {
+        "item": "受託試驗服務",
+        "percent": 2.0
       }
     ]
   },
@@ -27707,28 +27773,33 @@
     ]
   },
   "8048": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第四季法說會簡報(2026年1-11月產品別佔比)",
+    "verified": true,
     "items": [
       {
-        "item": "光纖介面卡",
-        "percent": 2.3
+        "item": "網路交換器",
+        "percent": 70.9
       },
       {
-        "item": "光纖交換器",
-        "percent": 85.01
-      },
-      {
-        "item": "光纖轉換器",
-        "percent": 3.85
-      },
-      {
-        "item": "網路卡及相關產品",
-        "percent": 0.39
+        "item": "工規網路交換器",
+        "percent": 16.18
       },
       {
         "item": "其他",
-        "percent": 8.45
+        "percent": 10.44
+      },
+      {
+        "item": "光纖轉換器",
+        "percent": 2.18
+      },
+      {
+        "item": "工規光纖轉換器",
+        "percent": 0.17
+      },
+      {
+        "item": "光纖介面卡",
+        "percent": 0.13
       }
     ]
   },
@@ -27879,20 +27950,25 @@
     ]
   },
   "8071": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(115.Q1~Q3 事業部門;其他為推算)",
+    "verified": true,
     "items": [
       {
-        "item": "事務機業務部門",
-        "percent": 40.5
+        "item": "零部件製造事業部門",
+        "percent": 43.5
       },
       {
-        "item": "電子零組件部門",
-        "percent": 39.42
+        "item": "電子產品事業部門",
+        "percent": 39.22
       },
       {
-        "item": "其他營運部門",
-        "percent": 20.08
+        "item": "通販事業部門",
+        "percent": 16.43
+      },
+      {
+        "item": "其他(推算)",
+        "percent": 0.85
       }
     ]
   },
@@ -28060,6 +28136,29 @@
       {
         "item": "砷化鎵晶片",
         "percent": 100.0
+      }
+    ]
+  },
+  "8087": {
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(前三季營收組成;其他為推算)",
+    "verified": true,
+    "items": [
+      {
+        "item": "工程",
+        "percent": 72.2
+      },
+      {
+        "item": "發電及售電",
+        "percent": 14.8
+      },
+      {
+        "item": "開發及申設",
+        "percent": 8.2
+      },
+      {
+        "item": "其他(推算)",
+        "percent": 4.8
       }
     ]
   },
@@ -30308,6 +30407,33 @@
       {
         "item": "其他營業收入",
         "percent": 9.58
+      }
+    ]
+  },
+  "9919": {
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(2026Q3 產品別營收佔比)",
+    "verified": true,
+    "items": [
+      {
+        "item": "衛生棉類",
+        "percent": 52
+      },
+      {
+        "item": "濕巾類",
+        "percent": 25
+      },
+      {
+        "item": "紙尿褲類",
+        "percent": 13
+      },
+      {
+        "item": "不織布及其他",
+        "percent": 9
+      },
+      {
+        "item": "口罩類",
+        "percent": 1
       }
     ]
   },
