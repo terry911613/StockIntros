@@ -29768,20 +29768,21 @@
     ]
   },
   "8488": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(2026年至Q3營收結構;四捨五入合計 99%)",
+    "verified": true,
     "items": [
       {
-        "item": "馬口鐵罐",
-        "percent": 42.8
+        "item": "鋁罐",
+        "percent": 65
       },
       {
-        "item": "鋁罐",
-        "percent": 55.7
+        "item": "馬口鐵罐",
+        "percent": 33
       },
       {
         "item": "加工收入",
-        "percent": 1.5
+        "percent": 1
       }
     ]
   },
