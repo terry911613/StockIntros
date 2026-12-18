@@ -44,9 +44,9 @@ def parse_chain(html):
     for m in tokens:
         if m.group(1):
             stage = m.group(1)
-        elif stage and m.group(2) not in seen:
+        elif m.group(2) not in seen:
             seen.add(m.group(2))
-            segs.append((stage, m.group(2), clean(m.group(3))))
+            segs.append((stage or "", m.group(2), clean(m.group(3))))
     out = []
     for stage, sid, name in segs:
         lm = re.search(r'id="companyList_%s"[^>]*>(.*?)<span class="company-number"' % sid, html, re.S)
@@ -68,10 +68,20 @@ def main():
     ic_names = dict(re.findall(r"<option value='([A-Z0-9]+)'[^>]*>([^<]+)</option>", get(BASE + "Q000", args.cache, "Q000")))
 
     MAX_CHAINS = 3  # a stock in more chains than this (鴻海, 台達電…) has no single "home" chain
+    flat = {}  # code -> {"ics", "peers"} from charts without stages
     per_stock = {}  # code -> {ic: {"up": {seg: codes}, "down": {seg: codes}}}
     for ic in [i for i in ics if i not in SKIP_CHAINS]:
         html = get(BASE + ic, args.cache, ic)
         segs = [(st, n, [c for c in cs if c in intros]) for st, _, n, cs in parse_chain(html)]
+        if segs and all(x[0] == "" for x in segs):
+            # flat chart (航運, 軟體, 其他…): categories only, no upstream/downstream.
+            # Same-category companies are real peers, so keep those and the reference link.
+            for _, n, cs in segs:
+                for code in cs:
+                    flat.setdefault(code, {"ics": set(), "peers": set()})
+                    flat[code]["ics"].add(ic)
+                    flat[code]["peers"].update(m for m in cs if m != code)
+            continue
         by_stage = {s: [x for x in segs if x[0] == s] for s in STAGES}
         print(ic, {s: len(v) for s, v in by_stage.items()}, sum(len(x[2]) for x in segs), "stocks")
         stages_of = {}
@@ -109,6 +119,15 @@ def main():
     except FileNotFoundError:
         chains = {}
     added = 0
+    for code, f in flat.items():
+        if code not in intros or len(f["ics"]) > MAX_CHAINS:
+            continue
+        entry = chains.setdefault(code, {})
+        refs = [{"name": ic_names.get(ic, ic), "ic": ic} for ic in sorted(f["ics"])]
+        entry["sources"] = list({r["ic"]: r for r in entry.get("sources", []) + refs}.values())
+        peers = sorted((p for p in f["peers"] if p in intros), key=lambda c: rank.get(c, 10**6))[:6]
+        if peers and not entry.get("manual"):
+            entry["peers"] = peers
     for code, sides in result.items():
         entry = chains.setdefault(code, {})
         if code in sources:
