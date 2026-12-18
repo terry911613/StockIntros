@@ -20368,16 +20368,17 @@
     ]
   },
   "6182": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(2026Q3 銷售分析)",
+    "verified": true,
     "items": [
       {
-        "item": "半導體產品",
-        "percent": 99.39
+        "item": "重摻矽晶圓",
+        "percent": 67
       },
       {
-        "item": "其他",
-        "percent": 0.61
+        "item": "輕摻矽晶圓",
+        "percent": 33
       }
     ]
   },
@@ -20454,16 +20455,25 @@
     ]
   },
   "6189": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(1–9月累計四大營業項目)",
+    "verified": true,
     "items": [
       {
-        "item": "香港）地區",
-        "percent": 65.91
+        "item": "IC",
+        "percent": 77.4
       },
       {
-        "item": "香港)地區",
-        "percent": 34.09
+        "item": "LCD",
+        "percent": 10.8
+      },
+      {
+        "item": "勁豐",
+        "percent": 7.1
+      },
+      {
+        "item": "Networking",
+        "percent": 4.6
       }
     ]
   },
@@ -20803,20 +20813,21 @@
     ]
   },
   "6215": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(2026 Q3 YTD 產品別)",
+    "verified": true,
     "items": [
       {
-        "item": "自動化零件",
-        "percent": 38.11
+        "item": "自動化設備與次系統",
+        "percent": 54
       },
       {
-        "item": "設備及模組",
-        "percent": 50.79
+        "item": "自動化零組件",
+        "percent": 36
       },
       {
-        "item": "機器人及其他",
-        "percent": 11.1
+        "item": "機器人",
+        "percent": 10
       }
     ]
   },
@@ -20889,32 +20900,33 @@
     ]
   },
   "6221": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(產品別營收)",
+    "verified": true,
     "items": [
       {
-        "item": "系統平台",
-        "percent": 22.29
+        "item": "企業網路設備軟硬體",
+        "percent": 42.27
       },
       {
         "item": "儲存設備",
-        "percent": 23.55
-      },
-      {
-        "item": "企業網路整合及資訊管理方案",
-        "percent": 36.44
+        "percent": 22.3
       },
       {
         "item": "專業顧問及維護服務",
-        "percent": 12.75
+        "percent": 18.38
+      },
+      {
+        "item": "系統平台",
+        "percent": 11.15
       },
       {
         "item": "電子商務安全產品",
-        "percent": 4.7
+        "percent": 5.62
       },
       {
-        "item": "其他",
-        "percent": 0.27
+        "item": "自有軟體",
+        "percent": 0.28
       }
     ]
   },
@@ -21814,24 +21826,21 @@
     ]
   },
   "6412": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(3Q26 營收占比)",
+    "verified": true,
     "items": [
       {
-        "item": "電子零組件產品",
-        "percent": 81.09
+        "item": "Cloud and Smart Solutions",
+        "percent": 52
       },
       {
-        "item": "消費性電子產品及其他電子產品",
-        "percent": 12.36
+        "item": "PC",
+        "percent": 38
       },
       {
-        "item": "智慧建築系統服務",
-        "percent": 6.11
-      },
-      {
-        "item": "其他",
-        "percent": 0.44
+        "item": "Consumer Electronics",
+        "percent": 10
       }
     ]
   },
@@ -22069,6 +22078,29 @@
       }
     ]
   },
+  "6456": {
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(第三季主要產品營收占比)",
+    "verified": true,
+    "items": [
+      {
+        "item": "其他",
+        "percent": 38
+      },
+      {
+        "item": "平板電腦觸控顯示模組",
+        "percent": 32
+      },
+      {
+        "item": "筆電觸控顯示模組",
+        "percent": 21
+      },
+      {
+        "item": "指紋辨識模組",
+        "percent": 9
+      }
+    ]
+  },
   "6461": {
     "year": 2025,
     "source": "2025 年度股東會年報",
@@ -22084,32 +22116,37 @@
     ]
   },
   "6464": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(2026年Q3各產品別銷售比重)",
+    "verified": true,
     "items": [
       {
         "item": "視訊收入",
-        "percent": 49.31
-      },
-      {
-        "item": "頻道出租收入",
-        "percent": 5.68
+        "percent": 49
       },
       {
         "item": "寬頻收入",
-        "percent": 17.19
+        "percent": 19
       },
       {
-        "item": "廣告收入",
-        "percent": 5.2
-      },
-      {
-        "item": "電路出租收入",
-        "percent": 2.49
+        "item": "商品銷售收入",
+        "percent": 9
       },
       {
         "item": "其他",
-        "percent": 20.13
+        "percent": 8
+      },
+      {
+        "item": "頻道出租收入",
+        "percent": 6
+      },
+      {
+        "item": "廣告收入",
+        "percent": 6
+      },
+      {
+        "item": "電路出租收入",
+        "percent": 3
       }
     ]
   },
@@ -22511,20 +22548,21 @@
     ]
   },
   "6510": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(2026 1Q~3Q 各產品累計占比)",
+    "verified": true,
     "items": [
       {
         "item": "晶圓測試卡",
-        "percent": 64.76
+        "percent": 71
       },
       {
-        "item": "IC 測試板",
-        "percent": 25.12
+        "item": "IC測試板",
+        "percent": 21
       },
       {
-        "item": "技術服務及其他",
-        "percent": 10.12
+        "item": "技術服務與其他",
+        "percent": 8
       }
     ]
   },
@@ -22972,20 +23010,60 @@
     ]
   },
   "6579": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年法說會簡報(2026 產品組合)",
+    "verified": true,
     "items": [
       {
-        "item": "單板電腦及周邊裝置",
-        "percent": 49.54
+        "item": "Embedded Computing",
+        "percent": 29
       },
       {
-        "item": "工業用系統產品",
-        "percent": 45.34
+        "item": "Smart Platform",
+        "percent": 28
       },
       {
-        "item": "其他",
-        "percent": 5.12
+        "item": "Applied Computing",
+        "percent": 18
+      },
+      {
+        "item": "UP",
+        "percent": 13
+      },
+      {
+        "item": "Others",
+        "percent": 12
+      }
+    ]
+  },
+  "6581": {
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(2026年前3季總營收占比)",
+    "verified": true,
+    "items": [
+      {
+        "item": "氧化鋅",
+        "percent": 79
+      },
+      {
+        "item": "其他廢棄物",
+        "percent": 11
+      },
+      {
+        "item": "爐碴",
+        "percent": 6
+      },
+      {
+        "item": "混凝土",
+        "percent": 2
+      },
+      {
+        "item": "集塵灰",
+        "percent": 1
+      },
+      {
+        "item": "廢耐火材",
+        "percent": 1
       }
     ]
   },
@@ -23540,36 +23618,37 @@
     ]
   },
   "6655": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(2026Q3 產品營收比重;四捨五入合計 101%)",
+    "verified": true,
     "items": [
       {
-        "item": "塗裝木皮板",
-        "percent": 29.62
-      },
-      {
         "item": "環保批批板",
-        "percent": 44.36
+        "percent": 45
       },
       {
-        "item": "環保美耐板",
-        "percent": 12.77
+        "item": "塗裝木皮板",
+        "percent": 31
       },
       {
-        "item": "KD 木地板",
-        "percent": 2.22
+        "item": "美耐板",
+        "percent": 13
       },
       {
-        "item": "科定系統櫃",
-        "percent": 3.88
+        "item": "系統櫃",
+        "percent": 4
       },
       {
-        "item": "科定房間門",
-        "percent": 3.0
+        "item": "房間門",
+        "percent": 3
       },
       {
         "item": "其他",
-        "percent": 4.15
+        "percent": 3
+      },
+      {
+        "item": "木地板",
+        "percent": 2
       }
     ]
   },
@@ -25791,12 +25870,21 @@
     ]
   },
   "6962": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(2026Q3 產品應用別)",
+    "verified": true,
     "items": [
       {
-        "item": "顯示器驅動IC",
-        "percent": 100.0
+        "item": "智能移動",
+        "percent": 64
+      },
+      {
+        "item": "工控車載",
+        "percent": 21
+      },
+      {
+        "item": "資訊設備",
+        "percent": 15
       }
     ]
   },
@@ -27027,24 +27115,21 @@
     ]
   },
   "7818": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第二季法說會簡報(2026H1 事業群營收佔比)",
+    "verified": true,
     "items": [
       {
-        "item": "水資源產品",
-        "percent": 61.16
+        "item": "水資源(OEM/ODM)",
+        "percent": 60
       },
       {
-        "item": "金屬產品",
-        "percent": 35.07
+        "item": "金屬(ODM/自有品牌)",
+        "percent": 35
       },
       {
-        "item": "工業水處理產品",
-        "percent": 3.68
-      },
-      {
-        "item": "其他",
-        "percent": 0.09
+        "item": "工業水(EPC)",
+        "percent": 5
       }
     ]
   },
@@ -27239,16 +27324,21 @@
     ]
   },
   "7856": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(2026 Q1-Q3 各產品累積占比)",
+    "verified": true,
     "items": [
       {
-        "item": "半導體設備及零組件",
-        "percent": 57.13
+        "item": "半導體設備與客製化解決方案",
+        "percent": 50.47
       },
       {
-        "item": "半導體技術服務",
-        "percent": 42.87
+        "item": "測試設備工程服務",
+        "percent": 25.5
+      },
+      {
+        "item": "探針卡與清潔材料",
+        "percent": 24.03
       }
     ]
   },
@@ -28082,6 +28172,37 @@
       }
     ]
   },
+  "8099": {
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(2026Q3 累積收入類別;四捨五入合計 99.9%)",
+    "verified": true,
+    "items": [
+      {
+        "item": "軟體技術服務",
+        "percent": 27.3
+      },
+      {
+        "item": "現代化資料中心",
+        "percent": 26.8
+      },
+      {
+        "item": "AI人工智慧",
+        "percent": 16.3
+      },
+      {
+        "item": "智慧終端週邊設備",
+        "percent": 15.2
+      },
+      {
+        "item": "通訊協作/網路/資安",
+        "percent": 8.9
+      },
+      {
+        "item": "其他",
+        "percent": 5.4
+      }
+    ]
+  },
   "8101": {
     "year": 2025,
     "source": "2025 年度股東會年報",
@@ -28233,6 +28354,29 @@
       {
         "item": "晶圓凸塊",
         "percent": 23.22
+      }
+    ]
+  },
+  "8155": {
+    "year": 2026,
+    "source": "2026 年法說會簡報(2026 產品應用別;四捨五入合計 99%)",
+    "verified": true,
+    "items": [
+      {
+        "item": "Server",
+        "percent": 82
+      },
+      {
+        "item": "IC Tester",
+        "percent": 9
+      },
+      {
+        "item": "IPC",
+        "percent": 7
+      },
+      {
+        "item": "Networking",
+        "percent": 1
       }
     ]
   },
@@ -30023,12 +30167,33 @@
     ]
   },
   "9911": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(9M26 營收結構)",
+    "verified": true,
     "items": [
       {
-        "item": "合併營收佔比",
-        "percent": 100.0
+        "item": "廚衛電",
+        "percent": 53.7
+      },
+      {
+        "item": "整體廚房",
+        "percent": 35.2
+      },
+      {
+        "item": "海外業務",
+        "percent": 3.7
+      },
+      {
+        "item": "其他",
+        "percent": 3.7
+      },
+      {
+        "item": "進口事業",
+        "percent": 2.8
+      },
+      {
+        "item": "家居事業",
+        "percent": 0.9
       }
     ]
   },
@@ -30249,32 +30414,33 @@
     ]
   },
   "9938": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(2026年1~9月自結營收比重)",
+    "verified": true,
     "items": [
       {
-        "item": "織帶(鞋帶) $",
-        "percent": 41.6
+        "item": "織帶/鞋帶",
+        "percent": 42.9
       },
       {
-        "item": "經編緹花網布",
-        "percent": 21.6
+        "item": "針織經編緹花",
+        "percent": 19.9
       },
       {
         "item": "鬆緊帶",
-        "percent": 12.4
+        "percent": 13.4
       },
       {
         "item": "黏扣帶",
-        "percent": 12.3
+        "percent": 12.7
       },
       {
-        "item": "射出鈎(及相關產品)",
-        "percent": 6.8
+        "item": "射出帶",
+        "percent": 7.0
       },
       {
-        "item": "其他(註)",
-        "percent": 5.3
+        "item": "其他",
+        "percent": 4.1
       }
     ]
   },
@@ -30317,6 +30483,37 @@
       {
         "item": "其他",
         "percent": 0.61
+      }
+    ]
+  },
+  "9940": {
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(2026年前三季各事業體營收比重)",
+    "verified": true,
+    "items": [
+      {
+        "item": "信義房屋",
+        "percent": 72
+      },
+      {
+        "item": "大陸開發事業子公司",
+        "percent": 10
+      },
+      {
+        "item": "國內開發事業子公司",
+        "percent": 7
+      },
+      {
+        "item": "國內非開發事業子公司",
+        "percent": 5
+      },
+      {
+        "item": "日本信義",
+        "percent": 5
+      },
+      {
+        "item": "大陸非開發事業子公司",
+        "percent": 1
       }
     ]
   },
