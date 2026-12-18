@@ -7500,20 +7500,21 @@
     ]
   },
   "2634": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(前三季累計營收占比)",
+    "verified": true,
     "items": [
       {
-        "item": "飛機及航空器維修類(註",
-        "percent": 50.45
+        "item": "國防",
+        "percent": 45
       },
       {
-        "item": "引擎類(註",
-        "percent": 46.9
+        "item": "民用",
+        "percent": 53
       },
       {
-        "item": "工業技術服務類",
-        "percent": 2.65
+        "item": "科技服務",
+        "percent": 2
       }
     ]
   },
@@ -7622,6 +7623,21 @@
       {
         "item": "其他服務收入",
         "percent": 7.96
+      }
+    ]
+  },
+  "2646": {
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(2026年1-11月,依客貨運收入金額計算)",
+    "verified": true,
+    "items": [
+      {
+        "item": "客運",
+        "percent": 86.4
+      },
+      {
+        "item": "貨運",
+        "percent": 13.6
       }
     ]
   },
@@ -9168,24 +9184,25 @@
     ]
   },
   "3026": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(合併營收產品別)",
+    "verified": true,
     "items": [
       {
         "item": "被動元件",
-        "percent": 42.0
+        "percent": 49
       },
       {
         "item": "主動元件",
-        "percent": 23.0
+        "percent": 22
       },
       {
         "item": "系統模組",
-        "percent": 14.0
+        "percent": 12
       },
       {
-        "item": "其他類",
-        "percent": 21.0
+        "item": "其它",
+        "percent": 17
       }
     ]
   },
@@ -9355,20 +9372,21 @@
     ]
   },
   "3035": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(第三季產品別,依金額計算)",
+    "verified": true,
     "items": [
       {
-        "item": "ASIC 及晶圓產品",
-        "percent": 78.85
+        "item": "量產(MP)",
+        "percent": 79.3
       },
       {
-        "item": "委託設計",
-        "percent": 12.72
+        "item": "委託設計(NRE)",
+        "percent": 8.4
       },
       {
-        "item": "智財元件及技術權利金",
-        "percent": 8.43
+        "item": "矽智財(IP)",
+        "percent": 12.2
       }
     ]
   },
@@ -15763,12 +15781,17 @@
     ]
   },
   "4749": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(第三季營收,依金額計算)",
+    "verified": true,
     "items": [
       {
-        "item": "精密特用化學材料",
-        "percent": 100.0
+        "item": "半導體應用材料",
+        "percent": 92.2
+      },
+      {
+        "item": "顯示器應用材料",
+        "percent": 7.8
       }
     ]
   },
