@@ -80,3 +80,9 @@ echo "2330 2317" | tr ' ' '\n' >> scripts/ir/seen.txt   # 讀過的代號(不論
 - 公司結構、集團關係的說法要上網查證再寫(曾查出聯華食品不屬聯華實業)。
 - 伺服器對 `fetch_revenue_mix.py` 會限速(約 30–60 秒/檔),不要平行跑第二個,限速是每 IP。
 - `/tmp` 可能被清掉:`mc.json`、venv 要重建。
+
+## Supply chain (`supply_chain.json`)
+
+- `scripts/gen_peers.py --rank mc.json`: same-industry peers (non-electronics industries only).
+- `scripts/fetch_tpex_chain.py --rank mc.json`: upstream/downstream from TPEx 產業價值鏈資訊平台 (ic.tpex.org.tw), the official source. Adjacent-stage segments of the stock's home chain; stocks in >3 chains and thematic chains (see `SKIP_CHAINS`) are skipped. Never overwrites entries with `"manual": true`.
+- `scripts/add_chain.py entries.json`: hand-researched entries (check each code's segment against `intros.json` first). Re-run the TPEx script after hand edits; mark hand entries `"manual": true`.
