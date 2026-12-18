@@ -62,6 +62,25 @@
       }
     ]
   },
+  "1109": {
+    "year": 2026,
+    "source": "2026 年法說會簡報(2026前三季合併營收比重)",
+    "verified": true,
+    "items": [
+      {
+        "item": "水泥銷售",
+        "percent": 94.22
+      },
+      {
+        "item": "再利用處理",
+        "percent": 4.39
+      },
+      {
+        "item": "租賃",
+        "percent": 1.39
+      }
+    ]
+  },
   "1203": {
     "year": 2025,
     "source": "2025 年度股東會年報",
@@ -4347,32 +4366,33 @@
     ]
   },
   "2109": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(第三季各胎別銷售比例)",
+    "verified": true,
     "items": [
       {
-        "item": "自行車胎",
-        "percent": 22.23
+        "item": "機車胎",
+        "percent": 51
       },
       {
-        "item": "機車胎",
-        "percent": 55.06
+        "item": "自行車胎",
+        "percent": 23
       },
       {
         "item": "農工業用胎",
-        "percent": 20.75
+        "percent": 23
       },
       {
         "item": "卡汽車胎",
-        "percent": 1.4
+        "percent": 1
       },
       {
-        "item": "輻射層外胎",
-        "percent": 0.39
+        "item": "輻射胎",
+        "percent": 1
       },
       {
         "item": "其他",
-        "percent": 0.17
+        "percent": 1
       }
     ]
   },
@@ -9719,16 +9739,17 @@
     ]
   },
   "3054": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(前三季主要產品別)",
+    "verified": true,
     "items": [
       {
-        "item": "電子產品 DRAM IC 、3C 產品",
-        "percent": 64.93
+        "item": "儲存裝置(DRAM等)",
+        "percent": 93.7
       },
       {
-        "item": "生技產品主要係營養保健食品等生技類產品。",
-        "percent": 35.07
+        "item": "其他(保健食品等)",
+        "percent": 6.3
       }
     ]
   },
@@ -10941,16 +10962,33 @@
     ]
   },
   "3290": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(2026年1-9月實績)",
+    "verified": true,
     "items": [
       {
-        "item": "及相機部品",
-        "percent": 94.0
+        "item": "電聲產品",
+        "percent": 33.5
       },
       {
-        "item": "模具上述應用塑膠零組件成型設備",
-        "percent": 6.0
+        "item": "車用產品",
+        "percent": 28.8
+      },
+      {
+        "item": "網通/商用",
+        "percent": 23.3
+      },
+      {
+        "item": "伺服器",
+        "percent": 8.6
+      },
+      {
+        "item": "醫療",
+        "percent": 5.4
+      },
+      {
+        "item": "其他",
+        "percent": 0.4
       }
     ]
   },
@@ -12471,24 +12509,25 @@
     ]
   },
   "3581": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(前三季營收結構)",
+    "verified": true,
     "items": [
       {
-        "item": "測試產品",
-        "percent": 22.23
+        "item": "Equipment",
+        "percent": 55.1
       },
       {
-        "item": "設備產品",
-        "percent": 65.07
+        "item": "Testing Interface",
+        "percent": 27.1
       },
       {
-        "item": "維修收入",
-        "percent": 10.85
+        "item": "Repair",
+        "percent": 12.3
       },
       {
-        "item": "其他",
-        "percent": 1.85
+        "item": "Others",
+        "percent": 5.5
       }
     ]
   },
@@ -12555,20 +12594,29 @@
     ]
   },
   "3594": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(前三季產品應用別)",
+    "verified": true,
     "items": [
       {
-        "item": "週邊",
-        "percent": 67.49
+        "item": "工業",
+        "percent": 41
       },
       {
-        "item": "板卡類",
-        "percent": 19.66
+        "item": "零售自動化",
+        "percent": 27
       },
       {
-        "item": "其他類",
-        "percent": 12.85
+        "item": "其他",
+        "percent": 16
+      },
+      {
+        "item": "車用電腦",
+        "percent": 9
+      },
+      {
+        "item": "醫療電腦",
+        "percent": 7
       }
     ]
   },
@@ -13737,16 +13785,17 @@
     ]
   },
   "4126": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(第三季產品類別)",
+    "verified": true,
     "items": [
       {
-        "item": "醫療耗材",
-        "percent": 94.84
+        "item": "非密閉式產品",
+        "percent": 81.1
       },
       {
-        "item": "工程等",
-        "percent": 5.16
+        "item": "密閉式抽痰管",
+        "percent": 18.9
       }
     ]
   },
@@ -15384,24 +15433,25 @@
     ]
   },
   "4569": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(前三季產品別)",
+    "verified": true,
     "items": [
       {
-        "item": "汽車類",
-        "percent": 56.5
-      },
-      {
         "item": "工業應用類",
-        "percent": 28.45
+        "percent": 46.31
       },
       {
-        "item": "3C 電子類",
-        "percent": 7.58
+        "item": "汽車類",
+        "percent": 44.75
+      },
+      {
+        "item": "3C電子類",
+        "percent": 4.84
       },
       {
         "item": "醫療類",
-        "percent": 7.47
+        "percent": 4.1
       }
     ]
   },
