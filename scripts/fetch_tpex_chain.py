@@ -17,7 +17,6 @@ import argparse, json, os, re, time, urllib.request
 BASE = "https://ic.tpex.org.tw/introduce.php?ic="
 MAX_CHAINS = 3
 MAX_PEERS = 20
-MAX_EVIDENCE_SEGMENT = 25  # peers from TPEx segments need a small segment AND revenue/intro evidence
 MAX_SEGMENT_SIZE = 40  # bigger segments (e.g. IC設計 with 105 names) are too coarse to call "peers"
 # Thematic chains whose segments are not product categories (checked by spot reading in 2026-12).
 SKIP_CHAINS = {"5400", "5800", "6000", "C100", "C300", "C400", "4100"}
@@ -100,8 +99,6 @@ def main():
             codes = [c for c in codes if c in intros]
             for code in codes:
                 chains_of.setdefault(code, set()).add(ic)
-                if len(codes) > MAX_SEGMENT_SIZE:
-                    continue
                 for peer in codes:
                     if peer != code:
                         shared.setdefault(code, {}).setdefault(peer, []).append(seg_name)
@@ -114,11 +111,9 @@ def main():
         def sort_key(peer):
             pct, hit = relevance(peer, shared[code][peer], mixes, intros)
             return (-pct, not hit, rank.get(peer, 10**6))
-        # no curated tag: keep only peers from small segments that show revenue or intro evidence
-        peers = sorted((p for p in shared.get(code, {})
-                        if len(shared_size[code][p]) and min(shared_size[code][p]) <= MAX_EVIDENCE_SEGMENT
-                        and (relevance(p, shared[code][p], mixes, intros)[0] > 0
-                             or relevance(p, shared[code][p], mixes, intros)[1])), key=sort_key)
+        # no curated tag: everyone in the same (not too large) TPEx segment, most relevant first
+        peers = sorted((p for p in shared.get(code, {}) if min(shared_size[code][p]) <= MAX_SEGMENT_SIZE),
+                       key=sort_key)
         entry = {"sources": [{"name": names.get(ic, ic), "ic": ic} for ic in sorted(ics_of)]}
         if peers:
             entry["peers"] = peers[:MAX_PEERS]
