@@ -203,20 +203,25 @@
     ]
   },
   "1227": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(2026年1-9月品類營收占比)",
+    "verified": true,
     "items": [
       {
-        "item": "營養食品類",
-        "percent": 37.0
+        "item": "食用油/調理食品",
+        "percent": 58
       },
       {
-        "item": "廚房料理食品類",
-        "percent": 54.0
+        "item": "乳品/穀物",
+        "percent": 23
       },
       {
-        "item": "其他類",
-        "percent": 9.0
+        "item": "保健/特殊營養品",
+        "percent": 14
+      },
+      {
+        "item": "其他",
+        "percent": 5
       }
     ]
   },
@@ -1771,32 +1776,33 @@
     ]
   },
   "1514": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(2026年1-9月產品組合比重)",
+    "verified": true,
     "items": [
       {
-        "item": "電機產品",
-        "percent": 18.8
+        "item": "電力電子/通訊電源",
+        "percent": 26.15
+      },
+      {
+        "item": "機電工程",
+        "percent": 19.84
+      },
+      {
+        "item": "配電盤",
+        "percent": 18.75
       },
       {
         "item": "變壓器",
-        "percent": 13.28
+        "percent": 18.33
       },
       {
-        "item": "電機器材",
-        "percent": 10.01
+        "item": "輸配電器材",
+        "percent": 10.23
       },
       {
-        "item": "電子產品",
-        "percent": 23.31
-      },
-      {
-        "item": "工程（含安裝）",
-        "percent": 24.48
-      },
-      {
-        "item": "代理及其他",
-        "percent": 10.12
+        "item": "其他代理",
+        "percent": 6.69
       }
     ]
   },
@@ -2592,40 +2598,17 @@
     ]
   },
   "1609": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(2026Q3 累計部門收入)",
+    "verified": true,
     "items": [
       {
-        "item": "塑膠電線電纜",
-        "percent": 16.25
+        "item": "電線電纜",
+        "percent": 94.2
       },
       {
-        "item": "交連聚乙烯電力電纜",
-        "percent": 56.58
-      },
-      {
-        "item": "橡膠電線電纜",
-        "percent": 0.71
-      },
-      {
-        "item": "裸銅線",
-        "percent": 10.5
-      },
-      {
-        "item": "漆包線",
-        "percent": 12.48
-      },
-      {
-        "item": "通信及光纖電纜",
-        "percent": 0.58
-      },
-      {
-        "item": "營建及其他",
-        "percent": 2.9
-      },
-      {
-        "item": "占營收淨額比例",
-        "percent": 0.24
+        "item": "太陽能及儲能",
+        "percent": 5.8
       }
     ]
   },
@@ -5015,20 +4998,17 @@
     ]
   },
   "2329": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第二季法說會簡報(2026 Q2 業務別佔全公司營收)",
+    "verified": true,
     "items": [
       {
-        "item": "封裝及測試",
-        "percent": 58.66
+        "item": "IC封測",
+        "percent": 58
       },
       {
-        "item": "電子產品製造",
-        "percent": 40.53
-      },
-      {
-        "item": "其他",
-        "percent": 0.81
+        "item": "EMS",
+        "percent": 42
       }
     ]
   },
@@ -16155,16 +16135,21 @@
     ]
   },
   "4915": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(第三季產品營收比重)",
+    "verified": true,
     "items": [
       {
-        "item": "消費性揚聲器電腦周邊產品",
-        "percent": 40.24
+        "item": "資訊產品",
+        "percent": 41
       },
       {
-        "item": "非電腦周邊產品",
-        "percent": 59.76
+        "item": "車用/智慧物聯",
+        "percent": 32
+      },
+      {
+        "item": "智慧生活",
+        "percent": 27
       }
     ]
   },
@@ -16487,20 +16472,25 @@
     ]
   },
   "4961": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(第三季主要產品分類)",
+    "verified": true,
     "items": [
       {
-        "item": "顯示器驅動I C",
-        "percent": 58.26
+        "item": "Mobile IC",
+        "percent": 39.32
       },
       {
-        "item": "電源管理I C",
-        "percent": 11.81
+        "item": "其他相關半導體(TCON/EPD/ESL/AI Chip)",
+        "percent": 29.85
       },
       {
-        "item": "其他相關半導體",
-        "percent": 29.93
+        "item": "顯示器驅動IC",
+        "percent": 20.45
+      },
+      {
+        "item": "電源管理IC",
+        "percent": 10.37
       }
     ]
   },
