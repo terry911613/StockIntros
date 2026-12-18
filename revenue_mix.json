@@ -23346,28 +23346,25 @@
     ]
   },
   "6609": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(2026Q3產品別;其他為推算)",
+    "verified": true,
     "items": [
       {
-        "item": "CNC 車床",
-        "percent": 82.65
+        "item": "CNC車床",
+        "percent": 84
       },
       {
         "item": "OEM車床",
-        "percent": 10.61
+        "percent": 10
       },
       {
-        "item": "PCB 鑽孔機",
-        "percent": 1.5
+        "item": "PCB鑽孔機",
+        "percent": 1
       },
       {
-        "item": "高速精密車床",
-        "percent": 0.02
-      },
-      {
-        "item": "其他",
-        "percent": 5.22
+        "item": "其他(推算)",
+        "percent": 5
       }
     ]
   },
@@ -24513,36 +24510,37 @@
     ]
   },
   "6776": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第四季法說會簡報(2026年1-11月累計營收占比;四捨五入合計 99.9%)",
+    "verified": true,
     "items": [
       {
-        "item": "資訊週邊產品",
-        "percent": 18.13
-      },
-      {
         "item": "系統產品",
-        "percent": 22.84
+        "percent": 20.4
       },
       {
-        "item": "軟體產品",
-        "percent": 13.25
+        "item": "Bluechip集團",
+        "percent": 17.4
       },
       {
         "item": "生活科技產品",
-        "percent": 21.32
+        "percent": 17.1
       },
       {
-        "item": "系統整合產品",
-        "percent": 4.27
+        "item": "PAM集團",
+        "percent": 15.2
       },
       {
-        "item": "橡膠及各類橡膠製品",
-        "percent": 20.04
+        "item": "資訊週邊產品",
+        "percent": 14.0
       },
       {
-        "item": "其他",
-        "percent": 0.15
+        "item": "軟體產品",
+        "percent": 10.8
+      },
+      {
+        "item": "IT基礎設施與運算",
+        "percent": 5.0
       }
     ]
   },
@@ -25529,6 +25527,29 @@
       }
     ]
   },
+  "6922": {
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(2026前三季產品別)",
+    "verified": true,
+    "items": [
+      {
+        "item": "AI邊緣運算電腦",
+        "percent": 45
+      },
+      {
+        "item": "強固型無風扇寬溫工業電腦",
+        "percent": 31
+      },
+      {
+        "item": "垂直市場應用電腦",
+        "percent": 17
+      },
+      {
+        "item": "I/O卡、週邊產品",
+        "percent": 7
+      }
+    ]
+  },
   "6923": {
     "year": 2025,
     "source": "2025 年度股東會年報",
@@ -26077,6 +26098,21 @@
       {
         "item": "服務收入",
         "percent": 7.78
+      }
+    ]
+  },
+  "6996": {
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(2026Q3 產品類別)",
+    "verified": true,
+    "items": [
+      {
+        "item": "車用",
+        "percent": 89.37
+      },
+      {
+        "item": "工控",
+        "percent": 10.63
       }
     ]
   },
@@ -27875,20 +27911,25 @@
     ]
   },
   "8074": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(合併營收產品別 2026 Q3)",
+    "verified": true,
     "items": [
       {
-        "item": "墊板",
-        "percent": 55.57
+        "item": "PCB墊板",
+        "percent": 59
       },
       {
         "item": "電木板",
-        "percent": 18.84
+        "percent": 18
+      },
+      {
+        "item": "美耐板",
+        "percent": 15
       },
       {
         "item": "其他",
-        "percent": 25.59
+        "percent": 8
       }
     ]
   },
@@ -28862,24 +28903,21 @@
     ]
   },
   "8383": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(2026Q1-Q3營收占比)",
+    "verified": true,
     "items": [
       {
-        "item": "工程收入",
-        "percent": 38.4
+        "item": "廠務工程",
+        "percent": 49
       },
       {
-        "item": "機械收入",
-        "percent": 7.2
+        "item": "精密零組件",
+        "percent": 48
       },
       {
-        "item": "精密零組件收入",
-        "percent": 54.2
-      },
-      {
-        "item": "其他",
-        "percent": 0.2
+        "item": "機械",
+        "percent": 3
       }
     ]
   },
@@ -29578,16 +29616,33 @@
     ]
   },
   "8482": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(2026年前三季度產品別)",
+    "verified": true,
     "items": [
       {
-        "item": "室內家具",
-        "percent": 89.82
+        "item": "沙發",
+        "percent": 60.52
       },
       {
-        "item": "其它",
-        "percent": 10.18
+        "item": "餐椅",
+        "percent": 14.1
+      },
+      {
+        "item": "紙箱",
+        "percent": 7.81
+      },
+      {
+        "item": "床具",
+        "percent": 7.2
+      },
+      {
+        "item": "擱腳",
+        "percent": 5.37
+      },
+      {
+        "item": "其他",
+        "percent": 5.0
       }
     ]
   },
@@ -30065,28 +30120,29 @@
     ]
   },
   "9905": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(2026年1-9月產品別,依金額計算)",
+    "verified": true,
     "items": [
       {
         "item": "鋁罐",
-        "percent": 67.0
+        "percent": 66.1
       },
       {
-        "item": "鋁(鐵)蓋(底)",
-        "percent": 17.0
-      },
-      {
-        "item": "塑膠膜",
-        "percent": 6.0
-      },
-      {
-        "item": "三片式鐵罐",
-        "percent": 1.0
+        "item": "鋁(鐵)易開蓋",
+        "percent": 17.3
       },
       {
         "item": "其他",
-        "percent": 9.0
+        "percent": 9.4
+      },
+      {
+        "item": "塑膠膜",
+        "percent": 6.5
+      },
+      {
+        "item": "三片式鐵罐、兩片式重覆擠壓罐",
+        "percent": 0.7
       }
     ]
   },
@@ -30306,20 +30362,17 @@
     ]
   },
   "9927": {
-    "year": 2025,
-    "source": "2025 年度股東會年報",
+    "year": 2026,
+    "source": "2026 年第三季法說會簡報(2026年前三季部門別)",
+    "verified": true,
     "items": [
       {
-        "item": "黃丹、紅丹",
-        "percent": 7.35
+        "item": "台灣部門(母公司及泰維)",
+        "percent": 58.0
       },
       {
-        "item": "鉛錠、鉛合金錠",
-        "percent": 91.4
-      },
-      {
-        "item": "其他(註)",
-        "percent": 1.25
+        "item": "越南部門(越南泰銘)",
+        "percent": 42.0
       }
     ]
   },
