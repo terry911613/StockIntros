@@ -88,3 +88,6 @@ echo "2330 2317" | tr ' ' '\n' >> scripts/ir/seen.txt   # 讀過的代號(不論
 
 ### Product tags (`product_tags.json`)
 Hand-curated per stock (currently all 203 半導體業 stocks; read intro + revenue mix before tagging). Stocks with tags get peers = any stock sharing a tag (most shared tags first, then cap) and the tags are shown on the card. Untagged stocks fall back to TPEx same-segment peers, only from segments ≤ 25 names and with revenue/intro evidence. To cover another industry, add its stocks to `product_tags.json` and rerun the script.
+
+### Product tags (`product_tags.json`)
+Hand-curated per stock (currently all 203 半導體業 stocks; read intro + revenue mix before tagging). Stocks with tags get peers = any stock sharing a tag (most shared tags first, then cap) and the tags are shown on the card. Untagged stocks fall back to TPEx same-segment peers, only from segments ≤ 25 names and with revenue/intro evidence. To cover another industry, add its stocks to `product_tags.json` and rerun the script.

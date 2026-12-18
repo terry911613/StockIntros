@@ -140,9 +140,8 @@ def main():
         entry["peers"] = peers[:MAX_PEERS]
         entry["notes"] = {p: note(p, overlap[p], mixes) for p in entry["peers"]}
         entry["notes"] = {p: t for p, t in entry["notes"].items() if t}
-        entry["shared"] = {p: overlap[p] for p in entry["peers"]}
         if not entry["peers"]:
-            entry.pop("peers"), entry.pop("notes"), entry.pop("shared")
+            entry.pop("peers"), entry.pop("notes")
     with open("supply_chain.json", "w") as f:
         json.dump(result, f, ensure_ascii=False, indent=1, sort_keys=True)
     print(len(result), "stocks;", sum("peers" in v for v in result.values()), "with peers")
