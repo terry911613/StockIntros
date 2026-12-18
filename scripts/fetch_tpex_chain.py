@@ -64,6 +64,8 @@ def main():
     intros = json.load(open("intros.json"))
     index = get("https://ic.tpex.org.tw/", args.cache, "index")
     ics = sorted(set(re.findall(r"introduce\.php\?ic=([A-Z0-9]+)", index)))
+    # the chain-picker <select> on any chain page maps ic code -> chain name
+    ic_names = dict(re.findall(r"<option value='([A-Z0-9]+)'[^>]*>([^<]+)</option>", get(BASE + "Q000", args.cache, "Q000")))
 
     MAX_CHAINS = 3  # a stock in more chains than this (鴻海, 台達電…) has no single "home" chain
     per_stock = {}  # code -> {ic: {"up": {seg: codes}, "down": {seg: codes}}}
@@ -90,9 +92,11 @@ def main():
                             entry[key].setdefault(n, set()).update(members)
 
     result = {}
+    sources = {}  # code -> [{"name", "ic"}] chain pages the stock is listed in, shown as references in the app
     for code, chains_of in per_stock.items():
         if len(chains_of) > MAX_CHAINS:
             continue
+        sources[code] = [{"name": ic_names.get(ic, ic), "ic": ic} for ic in chains_of]
         sides = {"upstream": {}, "downstream": {}}
         for entry in chains_of.values():
             for key, side in (("up", "upstream"), ("down", "downstream")):
@@ -107,6 +111,8 @@ def main():
     added = 0
     for code, sides in result.items():
         entry = chains.setdefault(code, {})
+        if code in sources:
+            entry["sources"] = sources[code]
         if entry.get("manual"):
             continue
         for side, segs in sides.items():
