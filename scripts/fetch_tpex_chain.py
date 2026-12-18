@@ -16,12 +16,8 @@ import argparse, json, os, re, time, urllib.request
 
 BASE = "https://ic.tpex.org.tw/introduce.php?ic="
 MAX_CHAINS = 3
-MAX_PEERS = 6
+MAX_PEERS = 20
 MAX_SEGMENT_SIZE = 40  # bigger segments (e.g. IC設計 with 105 names) are too coarse to call "peers"
-INDUSTRY_SOURCES = [
-    ("https://openapi.twse.com.tw/v1/opendata/t187ap03_L", "公司代號", "產業別"),
-    ("https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_O", "SecuritiesCompanyCode", "SecuritiesIndustryCode"),
-]
 # Thematic chains whose segments are not product categories (checked by spot reading in 2026-12).
 SKIP_CHAINS = {"5400", "5800", "6000", "C100", "C300", "C400", "4100"}
 
@@ -36,15 +32,42 @@ def get(url, cache, key, delay=0.5):
     return html
 
 def parse_segments(html):
-    """-> [(segment_id, [codes])] for every segment of a chain page"""
+    """-> [(segment_name, [codes])] for every segment of a chain page"""
     start = html.find('id="main_ic_panel"')
     ids = list(dict.fromkeys(re.findall(r'id="ic_link_([A-Z0-9]+)"', html[start:])))
     out = []
     for sid in ids:
         lm = re.search(r'id="companyList_%s"[^>]*>(.*?)<span class="company-number"' % sid, html, re.S)
         codes = re.findall(r"company_basic\.php\?stk_code=(\w+)", lm.group(1)) if lm else []
-        out.append((sid, list(dict.fromkeys(codes))))
+        title = re.search(r'id="companyList_%s" title="([^"]*)"' % sid, html)
+        out.append((title.group(1) if title else sid, list(dict.fromkeys(codes))))
     return out
+
+def keywords(segment):
+    """Keywords of a segment name, e.g. "硬板、軟板、IC載板製造" -> 硬板, 軟板, IC載板"""
+    out = []
+    for part in re.split(r"[、,/／及與和]|\(.*?\)", segment):
+        part = re.sub(r"(製造|加工|代工|相關|業|產品)$", "", part.strip())
+        if len(part) >= 2:
+            out.append(part)
+    return out
+
+def note(code, segments, mixes):
+    """The revenue item shown next to a peer: the best item matching the segment, else the largest item."""
+    items = (mixes.get(code) or {}).get("items", [])
+    kws = [k for seg in segments for k in keywords(seg)]
+    matched = [i for i in items if any(k in i["item"] for k in kws)]
+    # a matching item under 10% (e.g. 鋼胚 0.01%) says little about the business, so fall back to the largest item
+    matched = [i for i in matched if i["percent"] >= 10]
+    pick = max(matched or items, key=lambda i: i["percent"], default=None)
+    return f"{pick['item']} {pick['percent']:g}%" if pick else ""
+
+def relevance(code, segments, mixes, intros):
+    """How much of `code`'s business falls under the given segment names (percent from revenue mix)."""
+    kws = [k for seg in segments for k in keywords(seg)]
+    pct = sum(i["percent"] for i in (mixes.get(code) or {}).get("items", []) if any(k in i["item"] for k in kws))
+    hit = any(k in intros.get(code, "") for k in kws)
+    return pct, hit
 
 def main():
     ap = argparse.ArgumentParser()
@@ -54,42 +77,39 @@ def main():
     os.makedirs(args.cache, exist_ok=True)
     rank = {c: i for i, c in enumerate(json.load(open(args.rank))["rank"])}
     intros = json.load(open("intros.json"))
+    mixes = json.load(open("revenue_mix.json"))
     index = get("https://ic.tpex.org.tw/", args.cache, "index")
     ics = sorted(set(re.findall(r"introduce\.php\?ic=([A-Z0-9]+)", index)))
     # the chain-picker <select> on any chain page maps ic code -> chain name
     names = dict(re.findall(r"<option value='([A-Z0-9]+)'[^>]*>([^<]+)</option>",
                             get(BASE + "Q000", args.cache, "Q000")))
 
-    industry = {}    # exchange 產業別 per code; peers must agree with TPEx's segment on this too
-    for url, code_key, industry_key in INDUSTRY_SOURCES:
-        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-        for row in json.load(urllib.request.urlopen(req, timeout=60)):
-            industry[row[code_key].strip()] = row[industry_key].strip()
-
     chains_of = {}   # code -> set of ic
     shared = {}      # code -> {peer: number of shared segments}
     for ic in [i for i in ics if i not in SKIP_CHAINS]:
-        for _, codes in parse_segments(get(BASE + ic, args.cache, ic)):
+        for seg_name, codes in parse_segments(get(BASE + ic, args.cache, ic)):
             codes = [c for c in codes if c in intros]
             for code in codes:
                 chains_of.setdefault(code, set()).add(ic)
                 if len(codes) > MAX_SEGMENT_SIZE:
                     continue
                 for peer in codes:
-                    if peer != code and industry.get(peer) == industry.get(code):
-                        shared.setdefault(code, {}).setdefault(peer, 0)
-                        shared[code][peer] += 1
+                    if peer != code:
+                        shared.setdefault(code, {}).setdefault(peer, []).append(seg_name)
 
     result = {}
     for code, ics_of in chains_of.items():
         if len(ics_of) > MAX_CHAINS:
             continue
-        peers = sorted(shared.get(code, {}), key=lambda p: (-shared[code][p], rank.get(p, 10**6)))
-        if peers and shared[code][peers[0]] >= 2:  # strongest overlap only (e.g. 中華電 ~ 台灣大, 遠傳)
-            peers = [p for p in peers if shared[code][p] >= 2]
+        def sort_key(peer):
+            pct, hit = relevance(peer, shared[code][peer], mixes, intros)
+            return (-pct, not hit, rank.get(peer, 10**6))
+        peers = sorted(shared.get(code, {}), key=sort_key)
         entry = {"sources": [{"name": names.get(ic, ic), "ic": ic} for ic in sorted(ics_of)]}
         if peers:
             entry["peers"] = peers[:MAX_PEERS]
+            notes = {p: note(p, shared[code][p], mixes) for p in entry["peers"]}
+            entry["notes"] = {p: t for p, t in notes.items() if t}
         result[code] = entry
     with open("supply_chain.json", "w") as f:
         json.dump(result, f, ensure_ascii=False, indent=1, sort_keys=True)
