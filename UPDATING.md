@@ -81,8 +81,7 @@ echo "2330 2317" | tr ' ' '\n' >> scripts/ir/seen.txt   # 讀過的代號(不論
 - 伺服器對 `fetch_revenue_mix.py` 會限速(約 30–60 秒/檔),不要平行跑第二個,限速是每 IP。
 - `/tmp` 可能被清掉:`mc.json`、venv 要重建。
 
-## Supply chain (`supply_chain.json`)
+## Same-segment peers (`supply_chain.json`)
 
-- `scripts/gen_peers.py --rank mc.json`: same-industry peers (non-electronics industries only).
-- `scripts/fetch_tpex_chain.py --rank mc.json`: upstream/downstream from TPEx 產業價值鏈資訊平台 (ic.tpex.org.tw), the official source. Adjacent-stage segments of the stock's home chain; stocks in >3 chains and thematic chains (see `SKIP_CHAINS`) are skipped. Never overwrites entries with `"manual": true`.
-- `scripts/add_chain.py entries.json`: hand-researched entries (check each code's segment against `intros.json` first). Re-run the TPEx script after hand edits; mark hand entries `"manual": true`.
+- `scripts/fetch_tpex_chain.py --rank mc.json` rebuilds the whole file from TPEx 產業價值鏈資訊平台 (ic.tpex.org.tw): `peers` = other listed companies in the same segment (segment ≤ 40 names, same exchange 產業別, top 6) and `sources` = the chain pages the stock is listed in (reference links in the app).
+- Upstream/downstream are deliberately NOT included: the platform gives stages per chain, not real buy/sell relations. Only add such relations with a named, citable source (年報 named customers, 財報關係人交易, Apple supplier list).
