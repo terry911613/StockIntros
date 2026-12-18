@@ -1,5 +1,10 @@
 cache/
 review.txt
-.venv/
 __pycache__/
 .DS_Store
+scripts/ir/ir_dates*.json
+scripts/ir/mc.json
+scripts/ir/snip/
+scripts/ir/seen.txt
+scripts/ir/*.log
+.venv/

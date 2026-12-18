@@ -9,6 +9,9 @@
 | `intros.json` | 公司簡介,`{ "股票代號": "簡介" }`。兩句話、白話、只陳述事實 |
 | `revenue_mix.json` | 主要產品營收比重,來源為各公司股東會年報 |
 | `scripts/fetch_revenue_mix.py` | 從年報擷取營收比重的腳本 |
+| `scripts/add_verified.py` | 手動寫入法說會等已驗證的營收比重 |
+| `scripts/ir/` | 法說會 PDF 掃描與抽取腳本 |
+| `UPDATING.md` | **更新流程**(法說會每季、年報每年) |
 
 ### revenue_mix.json 格式
 
