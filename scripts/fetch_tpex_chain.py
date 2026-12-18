@@ -17,6 +17,7 @@ import argparse, json, os, re, time, urllib.request
 BASE = "https://ic.tpex.org.tw/introduce.php?ic="
 MAX_CHAINS = 3
 MAX_PEERS = 20
+MAX_EVIDENCE_SEGMENT = 25  # peers from TPEx segments need a small segment AND revenue/intro evidence
 MAX_SEGMENT_SIZE = 40  # bigger segments (e.g. IC設計 with 105 names) are too coarse to call "peers"
 # Thematic chains whose segments are not product categories (checked by spot reading in 2026-12).
 SKIP_CHAINS = {"5400", "5800", "6000", "C100", "C300", "C400", "4100"}
@@ -78,6 +79,13 @@ def main():
     rank = {c: i for i, c in enumerate(json.load(open(args.rank))["rank"])}
     intros = json.load(open("intros.json"))
     mixes = json.load(open("revenue_mix.json"))
+    # hand-curated product tags (product_tags.json): the exchange 產業別 is too coarse, e.g. every memory
+    # maker is just "半導體業". Stocks with tags get peers = stocks sharing a tag (any industry).
+    tags = json.load(open("product_tags.json"))
+    holders = {}
+    for code, ts in tags.items():
+        for t in ts:
+            holders.setdefault(t, []).append(code)
     index = get("https://ic.tpex.org.tw/", args.cache, "index")
     ics = sorted(set(re.findall(r"introduce\.php\?ic=([A-Z0-9]+)", index)))
     # the chain-picker <select> on any chain page maps ic code -> chain name
@@ -85,6 +93,7 @@ def main():
                             get(BASE + "Q000", args.cache, "Q000")))
 
     chains_of = {}   # code -> set of ic
+    shared_size = {}  # code -> {peer: [sizes of the shared segments]}
     shared = {}      # code -> {peer: number of shared segments}
     for ic in [i for i in ics if i not in SKIP_CHAINS]:
         for seg_name, codes in parse_segments(get(BASE + ic, args.cache, ic)):
@@ -96,6 +105,7 @@ def main():
                 for peer in codes:
                     if peer != code:
                         shared.setdefault(code, {}).setdefault(peer, []).append(seg_name)
+                        shared_size.setdefault(code, {}).setdefault(peer, []).append(len(codes))
 
     result = {}
     for code, ics_of in chains_of.items():
@@ -104,13 +114,35 @@ def main():
         def sort_key(peer):
             pct, hit = relevance(peer, shared[code][peer], mixes, intros)
             return (-pct, not hit, rank.get(peer, 10**6))
-        peers = sorted(shared.get(code, {}), key=sort_key)
+        # no curated tag: keep only peers from small segments that show revenue or intro evidence
+        peers = sorted((p for p in shared.get(code, {})
+                        if len(shared_size[code][p]) and min(shared_size[code][p]) <= MAX_EVIDENCE_SEGMENT
+                        and (relevance(p, shared[code][p], mixes, intros)[0] > 0
+                             or relevance(p, shared[code][p], mixes, intros)[1])), key=sort_key)
         entry = {"sources": [{"name": names.get(ic, ic), "ic": ic} for ic in sorted(ics_of)]}
         if peers:
             entry["peers"] = peers[:MAX_PEERS]
             notes = {p: note(p, shared[code][p], mixes) for p in entry["peers"]}
             entry["notes"] = {p: t for p, t in notes.items() if t}
         result[code] = entry
+    for code, ts in tags.items():
+        if code not in intros:
+            continue
+        overlap = {}
+        for t in ts:
+            for peer in holders[t]:
+                if peer != code:
+                    overlap.setdefault(peer, []).append(t)
+        # most shared tags first, then the stock's own primary tag, then market cap
+        peers = sorted(overlap, key=lambda p: (-len(overlap[p]), ts[0] not in overlap[p], rank.get(p, 10**6)))
+        entry = result.setdefault(code, {"sources": []})
+        entry["tags"] = ts
+        entry["peers"] = peers[:MAX_PEERS]
+        entry["notes"] = {p: note(p, overlap[p], mixes) for p in entry["peers"]}
+        entry["notes"] = {p: t for p, t in entry["notes"].items() if t}
+        entry["shared"] = {p: overlap[p] for p in entry["peers"]}
+        if not entry["peers"]:
+            entry.pop("peers"), entry.pop("notes"), entry.pop("shared")
     with open("supply_chain.json", "w") as f:
         json.dump(result, f, ensure_ascii=False, indent=1, sort_keys=True)
     print(len(result), "stocks;", sum("peers" in v for v in result.values()), "with peers")

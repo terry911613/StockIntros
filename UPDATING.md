@@ -85,3 +85,6 @@ echo "2330 2317" | tr ' ' '\n' >> scripts/ir/seen.txt   # 讀過的代號(不論
 
 - `scripts/fetch_tpex_chain.py --rank mc.json` rebuilds the whole file from TPEx 產業價值鏈資訊平台 (ic.tpex.org.tw): `peers` = other listed companies in the same segment (segment ≤ 40 names, same exchange 產業別, top 6) and `sources` = the chain pages the stock is listed in (reference links in the app).
 - Upstream/downstream are deliberately NOT included: the platform gives stages per chain, not real buy/sell relations. Only add such relations with a named, citable source (年報 named customers, 財報關係人交易, Apple supplier list).
+
+### Product tags (`product_tags.json`)
+Hand-curated per stock (currently all 203 半導體業 stocks; read intro + revenue mix before tagging). Stocks with tags get peers = any stock sharing a tag (most shared tags first, then cap) and the tags are shown on the card. Untagged stocks fall back to TPEx same-segment peers, only from segments ≤ 25 names and with revenue/intro evidence. To cover another industry, add its stocks to `product_tags.json` and rerun the script.
