@@ -233,6 +233,9 @@ def labels_look_clean(items):
             return False
         if re.search(r"本公司|年度|營業額|百分|合計|說明|\d{3}|約$|^[務品入]", label):
             return False
+        # 句子殘渣:「營收比重」「占整體營收比例」「…佔」「以及…」「…為」「平板玻璃 59.」「(1)」開頭編號
+        if re.search(r"比重|營收|營業比|比率|比例|占|佔|[%％]|^(以及|及|和)|[為達約]$|\.$|^[\(（]?\d+[\)）.、]|[\(（][^\)）]*$", label):
+            return False
     return True
 
 
